@@ -2,7 +2,7 @@
 
 > Tools and resources for locking down Kubernetes, checked by hand.
 
-I started keeping this list because most "best Kubernetes security tools" roundups online are either a vendor's product page in disguise, or the same six CNCF projects copied from 2022 without anyone checking if they're still maintained. This is what I actually reach for: runtime detection, admission control, scanning, RBAC auditing, network policy, secrets management, supply chain security, pentest tooling, and the hardening references I keep coming back to.
+Most "best Kubernetes security tools" roundups are a vendor's product page in disguise, or the same six CNCF projects copied from 2022 without anyone checking if they're still maintained. This is what I actually reach for: runtime detection, admission control, scanning, RBAC auditing, network policy, secrets management, supply chain security, pentest tooling, and the hardening references I keep going back to.
 
 A tool earns a spot here by doing something specific well and being open about how it does it. I'll list a sixty-star project right next to a CNCF graduate if it solves a real problem, since the goal is usefulness, not popularity. What gets cut: anything archived, anything whose own maintainers say to use something else instead, and anything that's just a weaker copy of a tool already on the list.
 
